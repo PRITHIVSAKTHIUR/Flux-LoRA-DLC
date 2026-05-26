@@ -76,8 +76,6 @@ uv run app.py
 
 ```
 
----
-
 ### **Core Requirements List**
 
 The application relies on the following primary packages (defined in `requirements.txt`):
@@ -96,8 +94,6 @@ numpy
 peft
 
 ```
-
----
 
 ### **Usage**
 
