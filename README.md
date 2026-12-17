@@ -22,7 +22,6 @@ https://github.com/user-attachments/assets/09318576-006d-4ccd-8efc-0360c7b289e3
 ├── README.md
 ├── requirements.txt
 └── uv.lock
-
 ```
 
 ### **Installation and Requirements**
@@ -35,14 +34,12 @@ To run Flux-LoRA-DLC locally, set up a Python environment with the dependencies 
 
 ```bash
 pip install pip>=26.1
-
 ```
 
 2. Install standard core configurations:
 
 ```bash
 pip install -r requirements.txt
-
 ```
 
 #### **Running with `uv` (Recommended)**
