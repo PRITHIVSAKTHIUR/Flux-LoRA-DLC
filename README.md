@@ -56,21 +56,18 @@ pip install -r requirements.txt
 ```bash
 git clone https://github.com/PRITHIVSAKTHIUR/Flux-LoRA-DLC.git
 cd Flux-LoRA-DLC
-
 ```
 
 **Step 3 — Initialize the project and install dependencies**
 
 ```bash
 uv sync
-
 ```
 
 **Step 4 — Run the script**
 
 ```bash
 uv run app.py
-
 ```
 
 ### **Core Requirements List**
@@ -89,7 +86,6 @@ spaces
 torch==2.11.0
 numpy
 peft
-
 ```
 
 ### **Usage**
